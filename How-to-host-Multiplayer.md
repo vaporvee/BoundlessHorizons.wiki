@@ -1,3 +1,10 @@
+## Methods:
+[**Free Method (Simplest method)**](#free-method-simplest-method)<br>
+<br>
+[**Own dedicated server (Minecraft server hoster)**](#own-dedicated-server-minecraft-server-hoster)<br>
+<br>
+[**Linux root server (Docker)**](linux-root-server-docker)
+
 # Free Method (Simplest method)
 The Modpack contains a mod called "World Host".
 This mod has a server that your client connects to, this server is used to communicate with other clients using World Host.
