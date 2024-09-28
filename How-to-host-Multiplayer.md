@@ -15,7 +15,7 @@ This mod has a server that your client connects to, this server is used to commu
 
 # Own dedicated server (Minecraft server hoster)
 In depth guide coming very soon.<br>
-[**DOWNLOAD THE SERVER JAR**](https://github.com/vaporvee/BoundlessHorizons/releases/latest)
+[**DOWNLOAD SERVER JAR HERE**](https://github.com/vaporvee/BoundlessHorizons/releases/latest)
 
 # Linux root server (Docker)
 Guide coming very soon...
