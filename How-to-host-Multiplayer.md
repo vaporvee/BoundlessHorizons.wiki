@@ -21,7 +21,7 @@ This mod has a server that your client connects to, this server is used to commu
 4. Now your friend(s) can join over the **main menu** on the "**Multiplayer**" button and then on the "**Friends**" button on the top right. I don't have enough friends to show you though.
 
 # Own dedicated server (Minecraft server hoster)
-Your server needs 4GB RAM or higher. A few CPU cores would also be great.
+**Your server needs 4GB RAM or higher. A few CPU cores would also be great.**<br>
 [**DOWNLOAD SERVER JAR HERE**](https://github.com/vaporvee/BoundlessHorizons/releases/latest)
 ## "There is an option to upload a custom jar file"
 1. Just upload it to your Minecaft server provider
