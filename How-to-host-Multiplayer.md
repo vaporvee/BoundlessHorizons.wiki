@@ -17,7 +17,7 @@ This mod has a server that your client connects to, this server is used to commu
 [**DOWNLOAD SERVER JAR HERE**](https://github.com/vaporvee/BoundlessHorizons/releases/latest)
 ## "There is an option to upload a custom jar file"
 1. Just upload it to your Minecaft server provider
-2. Make sure the Java version 22 is selected (Or make it be recognized as Minecraft 1.21.1)
+2. Make sure the Java version 22 is selected (or make it be recognized as Minecraft 1.21.1)
 3. Start your server
 
 If your server provider didn't already make you do this you have to
