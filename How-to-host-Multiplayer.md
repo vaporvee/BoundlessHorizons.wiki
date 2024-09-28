@@ -3,7 +3,7 @@
 <br>
 [**Own dedicated server (Minecraft server hoster)**](#own-dedicated-server-minecraft-server-hoster)<br>
 <br>
-[**Linux root server (Docker)**](linux-root-server-docker)
+[**Linux root server (Docker)**](#linux-root-server-docker)
 
 # Free Method (Simplest method)
 The Modpack contains a mod called "World Host".
