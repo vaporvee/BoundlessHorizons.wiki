@@ -14,7 +14,8 @@ This mod has a server that your client connects to, this server is used to commu
 4. Now your friend(s) can join over the **main menu** on the "**Multiplayer**" button and then on the "**Friends**" button on the top right. I don't have enough friends to show you though.
 
 # Own dedicated server (Minecraft server hoster)
-Guide coming very soon...
+In depth guide coming very soon.
+[**DOWNLOAD THE SERVER JAR**](https://github.com/vaporvee/BoundlessHorizons/releases/latest)
 
 # Linux root server (Docker)
 Guide coming very soon...
