@@ -49,5 +49,14 @@ If your server provider didn't already make you do this you have to
 1. Edit your "eula.txt" in your server files. There is an option "eula=false" set it to "eula=true".
 </details>
 
+## "There is an option to just select a modrinth modpack"
+1. Select the Boundless Horizons modpack ("boundless")
+2. Remove the following mods:<br>
+"Sounds"<br>
+Sodium extra<br>
+Watermedia<br>
+World Host<br>
+3. Start your server
+
 # Linux root server (Docker)
 Guide coming very soon...
