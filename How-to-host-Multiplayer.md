@@ -50,7 +50,7 @@ If your server provider didn't already make you do this you have to
 </details>
 
 ## "There is an option to just select a modrinth modpack"
-1. Select the Boundless Horizons modpack ("boundless")
+1. Select the Boundless Horizons modpack (Slug:"boundless"/ID:"ScTwzzH2")
 2. Remove the following mods:<br>
 "Sounds"<br>
 Sodium extra<br>
