@@ -24,7 +24,7 @@ This mod has a server that your client connects to, this server is used to commu
 **Your server needs 4GB RAM or higher. A few CPU cores would also be great.**<br>
 The steps can be slightly diefferent depending on your Minecraft server hoster.<br>
 <br>
-[**📦Download server Jar here📦**](https://github.com/vaporvee/BoundlessHorizons/releases/latest)
+[**📦Download server Jar here📦**](https://github.com/vaporvee/BoundlessHorizons/releases/latest/download/boundless-server.jar)
 <br><br>
 ## "There is an option to upload a custom jar file"
 1. Just upload it to your Minecaft server hoster.
